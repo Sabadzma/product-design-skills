@@ -4,7 +4,7 @@ Five agent skills for designers to document UX decisions, explore scenarios and 
 
 ## Install
 
-From the project where you want to use the skills, run the following command. This installs the full collection. Keep the four UX documentation skills together for shared templates and handoffs. You can also install the component skill alone by replacing `--skill '*'` with `--skill component-from-figma`.
+From the project where you want to use the skills, run the following command. This installs the full collection. Keep the four UX documentation skills together for shared templates and handoffs. You can also install the component skill alone by replacing `--skill '*'` with `--skill figma-to-component-prompt`.
 
 ```sh
 npx skills add Sabadzma/product-design-skills --skill '*'
@@ -18,11 +18,11 @@ npx skills add Sabadzma/product-design-skills --skill '*'
 | [ux-docs](skills/ux-docs/SKILL.md) | Turn existing designs, project materials, and agreed decisions into a first set of UX docs. If docs already exist, the agent follows the update workflow. |
 | [update-ux-docs](skills/update-ux-docs/SKILL.md) | Capture decisions and concrete scenarios the user raised or selected in a conversation, then update the affected features and references. |
 | [explore-ux-scenarios](skills/explore-ux-scenarios/SKILL.md) | Ask explicitly for situations to consider when reviewing a feature, flow, or screen. The skill returns a list in chat and saves scenarios when asked. |
-| [component-from-figma](skills/component-from-figma/SKILL.md) | Ask explicitly for a copyable implementation prompt for a separate coding session. The skill leaves the project and design unchanged. |
+| [figma-to-component-prompt](skills/figma-to-component-prompt/SKILL.md) | Ask explicitly for a copyable implementation prompt for a separate coding session. The skill leaves the project and design unchanged. |
 
 ## Component handoff
 
-Ask “Use `component-from-figma` to prepare an implementation prompt for this component” and include the Figma link. Optionally add usage examples, motion references or project constraints. Review the decisions and copy the resulting prompt into your coding session. See the [badge example](skills/component-from-figma/references/examples/badge.md).
+Ask “Use `figma-to-component-prompt` to prepare an implementation prompt for this component” and include the Figma link. Optionally add usage examples, motion references or project constraints. Review the decisions and copy the resulting prompt into your coding session. See the [badge example](skills/figma-to-component-prompt/references/examples/badge.md).
 
 ## Example UX documentation workflow
 

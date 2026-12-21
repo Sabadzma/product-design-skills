@@ -1,9 +1,9 @@
 ---
-name: component-from-figma
-description: Prepare a standalone implementation prompt from a Figma component link for a separate coding session. Inspect the design and project, resolve important decisions, and define the API and acceptance criteria. Use only when the user explicitly requests the component-from-figma skill.
+name: figma-to-component-prompt
+description: Prepare a standalone implementation prompt from a Figma component link for a separate coding session. Inspect the design and project, resolve important decisions, and define the API and acceptance criteria. Use only when the user explicitly requests the figma-to-component-prompt skill.
 ---
 
-# Component from Figma
+# Figma to component prompt
 
 Run only when the user explicitly asks to use this skill. A Figma link or implementation request alone does not invoke it. Keep this session read-only. Return the prompt in chat. Do not implement, modify files or designs, create branches or start a coding session.
 
