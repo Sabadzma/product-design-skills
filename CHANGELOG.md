@@ -1,5 +1,11 @@
 # product-design-skills
 
+## 0.1.3
+
+### Patch Changes
+
+- 4c69920: Keep figma-to-component-prompt focused on the requested component and its nested parts. Additional public components now require an explicit request or approval.
+
 ## 0.1.2
 
 ### Patch Changes
