@@ -1,5 +1,11 @@
 # product-design-skills
 
+## 0.1.2
+
+### Patch Changes
+
+- 18f574c: Use figma-to-component-prompt to prepare a coding prompt that preserves Figma properties, defaults, slots, nested overrides and visibility controls, explains necessary differences and checks contrast and behavior.
+
 ## 0.1.1
 
 ### Patch Changes
