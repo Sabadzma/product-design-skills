@@ -1,6 +1,6 @@
 # Inspect the component
 
-Resolve the selected node using read-only design capabilities. For a page, frame or section, narrow the search to plausible components. Ask which target to use if several remain. Follow instances to their main component and parent set when accessible. Compare the selected instance with its definition, including overrides, nested swaps and visibility. Preserve the intended starting variant separately from library defaults.
+Resolve the selected node using read-only design capabilities. For a page, frame or section, trace which definitions contain instances of others, including through slots. Use that evidence and the request to distinguish the target from its parts, variants and demonstrations. Separate component sets on the canvas can belong to one hierarchy. Respect an explicitly targeted child. Ask which target to use only if several plausible targets remain. Follow instances to their main component and parent set when accessible. Compare the selected instance with its definition, including overrides, nested swaps and visibility. Preserve the intended starting variant separately from library defaults.
 
 If the definition is inaccessible or detached, describe only the visible instance and mark unknown defaults and coverage. If the whole file is blocked, request an accessible link, screenshots or exported design data while continuing independent project research. Without enough evidence to identify the component and its purpose, report the blocker instead of inventing a specification.
 
