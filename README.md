@@ -22,7 +22,7 @@ npx skills add Sabadzma/product-design-skills --skill '*'
 
 ## Component handoff
 
-Ask “Use `figma-to-component-prompt` to prepare an implementation prompt for this component” and include the Figma link. Optionally add usage examples, motion references or project constraints. Review the decisions and copy the resulting prompt into your coding session. See the [badge example](skills/figma-to-component-prompt/references/examples/badge.md) or the [shared properties for two segmented controls](skills/figma-to-component-prompt/references/examples/segmented-controls.md).
+Ask “Use `figma-to-component-prompt` to prepare an implementation prompt for this component” and include the Figma link. Optionally add usage examples, motion references or project constraints. Review the decisions and copy the resulting prompt into your coding session. See the [badge example](skills/figma-to-component-prompt/references/examples/badge.md) or the [nested list example](skills/figma-to-component-prompt/references/examples/nested-list.md).
 
 ## Example UX documentation workflow
 

@@ -1,10 +1,10 @@
 # Write the standalone prompt
 
-Address the coding agent directly. Combine or omit sections according to complexity. Use the [badge example](examples/badge.md) for a compact handoff. For a small change, group related facts by source, combine the checks into a short list and compress the working agreement into a paragraph. State each decision once. Use a single mapping for shared properties and list only differences between related components. Collapse repeated states into rules and exceptions. Keep exact values, consequential conflicts and observable tests. Omit the inspection transcript and generic checklists.
+Address the coding agent directly. Combine or omit sections according to complexity. Use the [badge example](examples/badge.md) for a compact handoff. For a small change, group related facts by source, combine the checks into a short list and compress the working agreement into a paragraph. State each decision once. Map shared properties once at their owner. Collapse repeated states into rules and exceptions. Keep exact values, consequential conflicts and observable tests. Omit the inspection transcript and generic checklists.
 
 ## Objective and sources
 
-Name the component, purpose, consumers, scope and exclusions. Include direct component and motion references where appropriate, node identifiers, relevant project paths and revision if known and useful. Preserve findings that would otherwise require access to the original session. State inspection limitations and any evidence still needed.
+Name the requested public component, purpose, consumers and exclusions. Identify its nested parts and how they compose. Keep independent alternatives out of the title and deliverables unless requested or approved. Include direct component and motion references where appropriate, node identifiers, relevant project paths and revision if known and useful. Preserve findings that would otherwise require access to the original session. State inspection limitations and any evidence still needed.
 
 ## Contract and implementation
 
@@ -22,4 +22,4 @@ Define done with observable outcomes. Pair each important scenario with its expe
 
 Adapt this compact paragraph to the user's instructions.
 
-> Verify current sources and conventions in the assigned workspace. Branch only when appropriate and authorized. Preserve settled decisions. Raise only blockers or new material conflicts with a recommendation and rationale, at most two questions at once and five total. Summarize the plan, API mappings and departures for one approval before edits unless already approved or waived. Then implement, document, test and verify the rendered result. Report changes, passed, failed and unperformed checks, known prior failures and remaining differences.
+> Verify current sources and conventions in the assigned workspace. Branch only when appropriate and authorized. Preserve settled decisions and the stated component hierarchy. Obtain agreement before adding any independent public component. Raise only blockers or new material conflicts with a recommendation and rationale, at most two questions at once and five total. Summarize the plan, API mappings and departures for one approval before edits unless already approved or waived. Then implement, document, test and verify the rendered result. Report changes, passed, failed and unperformed checks, known prior failures and remaining differences.

@@ -22,7 +22,9 @@ Prefer direct parity wherever feasible. An existing primitive with a different A
 
 When an existing API derives visibility from content, test omitted, explicitly false and explicitly true separately. For example, an older component may show any supplied icon while Figma defaults Show icon to false. Keep the explicit flag authoritative. If omitted flags must preserve legacy behavior, document that exception and set the Figma default explicitly in the playground. Check both legacy and new calls.
 
-Distinguish semantics by user task. For example, selecting a value and switching panels may share one appearance. If both are required, share visual properties, defaults and styling across a choice control and tabs. Keep their focus, roles, events and content relationships separate. Avoid a public mode flag that permits incompatible combinations. See the [segmented controls example](examples/segmented-controls.md).
+Choose accessible semantics for the confirmed task. Different consumer contexts can use the same component. Check what the component owns and what the consumer does in response. A consumer updating other content does not by itself establish a new control or API.
+
+Use existing primitives, private helpers or scoped child components when they preserve composition. A separate source file or export required by the framework need not create another independently usable component. See the [nested list example](examples/nested-list.md) for one public component with repeatable children.
 
 ## Verify the contract
 
