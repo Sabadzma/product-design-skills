@@ -5,7 +5,7 @@ In this fictional example the design calls the control “Dropdown”. The desig
 ```markdown
 Use the existing Select in ui/Select.tsx. The confirmed task is selecting one value. Exclude command execution and search. The consumer owns the selected value and supplies options. Preserve the existing label association, focus ring and keyboard behavior.
 
-Recommended usage with the existing controlled API
+The detached instance exposes no verifiable property definitions. Use the existing controlled API provisionally and compare names, defaults and slot support once the definition becomes available.
 
 <Select label="Sort by" options={sortOptions} value={sortKey} onChange={setSortKey} />
 

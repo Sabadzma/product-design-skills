@@ -4,6 +4,8 @@ Read prototype reactions (for example, get_interaction_context) and inspect time
 
 For each interaction record trigger, source state, conditions, action, destination, and what happens on cancellation or interruption. Distinguish component behavior from navigation owned by the consumer and from demonstration loops, pauses and resets.
 
+Trace what changes on the target and its siblings. Separate visual feedback, persistent state and business effects. A nested prototype may flip its own Active flag without enforcing the group's selection rule. Check reselection, event ownership and cancellation against usage and confirmed decisions. State the observed action, intended outcome and any departure once. Preserve compatible timing and feedback. Never infer a production state model solely from prototype wiring.
+
 For overlapping tracks, use one row per segment. Keep entry and exit separate.
 
 | Transition | Layer | Property | From → to | Start or delay | Duration | Easing |
